@@ -28,17 +28,5 @@ class SchemaHooks implements LoadExtensionSchemaUpdatesHook {
 			"$path/$type/tables-generated.sql",
 			true
 		] );
-
-		if ( $type !== 'sqlite' ) {
-			// 1.38
-			$updater->addExtensionUpdateOnVirtualDomain( [
-				'virtual-bouncehandler',
-				'modifyField',
-				'bounce_records',
-				'br_timestamp',
-				"$path/$type/patch-bounce_records-br_timestamp.sql",
-				true
-			] );
-		}
 	}
 }
