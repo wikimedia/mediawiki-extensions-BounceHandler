@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apihelp-bouncehandler-example-1": "Risevi par ełaborasion un mesajo e-mail tornà indrìo co'l contegnùo \"This is a test email\".",
+	"apihelp-bouncehandler-summary": "Risevi un mesajo e-mail tornà indrìo e ełàborało par jestir el destinatario a cui che no xe rivà.",
+	"apihelp-bouncehandler-param-email": "El mesajo e-mail tornà indrìo.",
+	"apierror-bouncehandler-internalonly": "Sto mòduło API el xe soło par uxo interno."
+}
