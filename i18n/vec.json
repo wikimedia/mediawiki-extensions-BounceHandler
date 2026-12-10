@@ -1,0 +1,13 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"bouncehandler-desc": "El juta a jestir i mesaji e-mail tornà indrìo par MediaWiki",
+	"bouncehandler-notify_subject": "Eror tenporaneo de consegna de e-mail",
+	"notification-bouncehandler": "{{GENDER:$1|El to}} indiriso e-mail rejistrà no'l xe pì vàłido.",
+	"notification-bouncehandler-flyout": "{{GENDER:$2|El to}} indiriso e-mail rejistrà $1 el xe stà desiscrito par pì erori de consegna dei mesaji. Te połi [[Special:ConfirmEmail|verifegar da novo {{GENDER:$2|el to}} indiriso e-mail]].",
+	"notification-link-text-change-email": "Canbia el to indiriso e-mail",
+	"notification-header-unsubscribe-bouncehandler": "{{GENDER:$4|El to}} indiriso e-mail rejistrà $3 el xe stà desiscrito par pì erori de consegna dei mesaji. Te połi verifegar da novo {{GENDER:$4|el to}} indiriso e-mail."
+}
