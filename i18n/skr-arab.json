@@ -1,8 +1,14 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"notification-link-text-change-email": "اپنا ای میل پتہ وٹاؤ"
+	"bouncehandler-desc": "میڈیا وکی کیتے ای میل واپسیاں نال نمٹݨ وچ مدد کریندے",
+	"bouncehandler-notify_subject": "عارضی باؤنس واپس آندا پئے",
+	"notification-bouncehandler": "{{GENDER:$1|تُہاݙا}} رجسٹرڈ ای میل پتہ ہݨ درست کائنی۔",
+	"notification-bouncehandler-flyout": "{{GENDER:$2|تہاݙا}} رجسٹرڈ ای میل پتہ $1 کئی سنیہا ترسیل ناکامیاں دی وجہ توں غیر سبسکرائب تھی ڳیا ہے۔ تساں [[Special:ConfirmEmail|{{GENDER:$2|اپݨا}} ای میل پتہ ٻیا تصدیق کر سڳدے ہو]]۔",
+	"notification-link-text-change-email": "اپنا ای میل پتہ وٹاؤ",
+	"notification-header-unsubscribe-bouncehandler": "{{GENDER:$4|تہاݙا}} رجسٹرڈ ای میل پتہ $3 کئی سنیہا ترسیل ناکامیاں دی وجہ توں غیر سبسکرائب تھی ڳیا ہے۔ تساں {{GENDER:$4|اپݨا}} ای میل پتہ ٻیا تصدیق کر سڳدے ہو۔"
 }
