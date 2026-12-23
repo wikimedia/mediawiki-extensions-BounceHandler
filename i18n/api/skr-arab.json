@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-bouncehandler-example-1": "\"This is a test email\" مواد آلی باؤنس ای میل وصول کرو تے پروسیس کرو۔",
+	"apihelp-bouncehandler-summary": "باؤنس ای میل وصول کرو تے ناکام وصول کنندہ سنبھالݨ کیتے پروسیس کرو۔",
+	"apihelp-bouncehandler-param-email": "باؤنس ای میل۔",
+	"apierror-bouncehandler-internalonly": "ایہ API ماڈیول صرف اندرونی ورتارے کیتے اے۔"
+}
